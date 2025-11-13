@@ -66,5 +66,5 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', marginTop: 18, justifyContent: 'center' },
   link: { color: '#2f80ed', fontWeight: '600' },
   error: { color: '#e74c3c', marginTop: 12, textAlign: 'center' },
-  eyeBtn: { position: 'absolute', right: 12, top: 46 }
+  eyeBtn: { position: 'absolute', right: 12, top: 43 }
 });
